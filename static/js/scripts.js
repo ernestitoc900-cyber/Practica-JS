@@ -8,3 +8,15 @@ function mayor_que(){
         alert("El " + numero2 + " menor")
     }
 }
+
+function saludo() {
+   const humano = document.getElementById("texto-nombre").value;
+   alert("Hello world," + humano);
+}
+
+function sumar(){
+    let numero1 = parseInt(document.getElementById("numero1").value);
+    let numero2 = parseInt(document.getElementById("numero2").value);
+    let suma = numero1 + numero2;
+    alert("La suma es " + suma);
+}
